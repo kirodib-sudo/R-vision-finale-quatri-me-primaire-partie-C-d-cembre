@@ -1,0 +1,401 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Révision de Mathématiques – Quatrième primaire – Partie C : mesures et géométrie</title>
+<style>
+:root{--bg:#f4f6fb;--c:#fff;--t:#1c2333;--m:#667085;--p:#2f6fed;--ok:#188a4a;--okb:#e4f6ec;--ko:#c0392b;--kob:#fdeaea;--b:#d6dbe7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151c;--c:#1c212c;--t:#e8ebf2;--m:#9aa3b5;--p:#6b9bff;--ok:#4cd08a;--okb:#16332380;--ko:#ff7b6b;--kob:#3a1c1c;--b:#323a4b}}
+:root[data-theme="dark"]{--bg:#12151c;--c:#1c212c;--t:#e8ebf2;--m:#9aa3b5;--p:#6b9bff;--ok:#4cd08a;--okb:#16332380;--ko:#ff7b6b;--kob:#3a1c1c;--b:#323a4b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+#app{max-width:680px;margin:0 auto;padding:16px}
+h1{font-size:1.3rem;margin:.2em 0}h2{font-size:1.1rem;margin:.2em 0 .8em;line-height:1.5}
+.card{background:var(--c);border:1px solid var(--b);border-radius:14px;padding:18px;margin-bottom:12px}
+.bar{height:8px;background:var(--b);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--p);transition:width .3s}
+.lab{color:var(--m);font-size:.85rem;margin:8px 0}
+.o{display:block;width:100%;text-align:left;background:var(--c);color:var(--t);border:2px solid var(--b);border-radius:10px;padding:11px 14px;margin:8px 0;font:inherit;cursor:pointer}
+.o.s{border-color:var(--p)}.o.ok{border-color:var(--ok);background:var(--okb)}.o.ko{border-color:var(--ko);background:var(--kob)}
+input{width:100%;box-sizing:border-box;padding:12px;font:inherit;border:2px solid var(--b);border-radius:10px;background:var(--c);color:var(--t)}
+.btn{background:var(--p);color:#fff;border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:600;cursor:pointer;margin:10px 8px 0 0}
+.btn.g{background:transparent;color:var(--p);border:2px solid var(--p)}
+.fb{border-radius:10px;padding:12px 14px;margin-top:12px;overflow-x:auto}.fb.g{background:var(--okb)}.fb.r{background:var(--kob)}
+.fb ol{margin:6px 0 0;padding-left:20px}
+.big{font-size:2.6rem;font-weight:800;color:var(--p);text-align:center;margin:0}
+.rv{border-bottom:1px solid var(--b);padding:10px 0}.rv small{color:var(--m)}
+.hd{background:var(--p);color:#fff;text-align:center;padding:14px 12px;line-height:1.35}.hd b{display:block;font-size:1.25rem}.hd span{display:block;font-size:.95rem}
+.nw{display:block;white-space:nowrap;overflow-x:auto;font-size:1.05rem;padding:6px 0}.ni{white-space:nowrap}
+.fr{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;line-height:1.15;margin:0 2px;font-size:.95em}.fr i{font-style:normal;padding:0 3px}.fr i:first-child{border-bottom:1.5px solid currentColor}
+table.am{border-collapse:collapse;margin:8px auto;font-size:1rem;font-weight:400}.am td,.am th{border:1px solid var(--b);padding:5px 10px;text-align:center}.am th{background:var(--okb)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.chip{border:2px solid var(--b);border-radius:10px;padding:8px 14px;background:var(--c);color:var(--t);font:inherit;cursor:pointer}.chip.u{opacity:.35}
+.seq{min-height:34px;padding:6px 8px;border:2px dashed var(--b);border-radius:10px;margin:6px 0}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px;max-width:340px}.kb{padding:12px 6px;font:inherit;font-size:1.1rem;border:2px solid var(--b);border-radius:10px;background:var(--c);color:var(--t);cursor:pointer}
+pre.alg{font:600 1.1rem/1.4 ui-monospace,Menlo,Consolas,monospace;display:table;margin:8px auto;padding:6px 14px;background:var(--bg);border-radius:8px;white-space:pre}
+.am .op{border:0;padding:4px 1px;background:none}.am.pv{font-size:.9rem}.am.pv td,.am.pv th{padding:4px 7px}.fb .am{font-size:.85rem}.fb .am td,.fb .am th{padding:4px 4px}.am th:empty{padding:0;border:0;background:none}.am td b{font-weight:700}
+.dfig{border:2px solid var(--b);border-radius:10px;padding:8px;margin:8px 0;overflow-x:auto}.dtop{font-weight:700;text-align:center;font-size:1.05em;margin-bottom:6px}.dboxes{display:flex;justify-content:center}.dbox{border-left:2px solid var(--b);padding:0 10px}.dbox:first-child{border-left:0}.dbox pre{margin:0;font:600 1em/1.4 ui-monospace,Menlo,Consolas,monospace}
+#gxg{touch-action:manipulation}#gxg rect{cursor:pointer}
+#nl,#gr{touch-action:manipulation;cursor:pointer}
+#lv svg{max-width:100%}
+.sb-top{max-width:680px;margin:12px auto 0;padding:0 16px}
+.sb-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:var(--c);border:1px solid var(--b);border-radius:12px;padding:10px 14px;font-size:.92rem}
+.sb-cnt b{color:var(--p);font-size:1.05rem}
+.sb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+@media(max-width:520px){.sb-row{grid-template-columns:1fr}}
+.sb-btn-sm{padding:6px 10px;font-size:.82rem;margin:0}
+.sb-msg{font-size:.85rem;color:var(--m);margin-top:6px}
+</style></head><body><header class="hd"><b>Collège Saint-Marc</b><span>Révision du mois de décembre</span><span>Quatrième primaire · Partie C : mesures et géométrie</span></header>
+<div class="sb-top" id="sb-box">
+  <div class="sb-bar">
+    <div class="sb-cnt">Élèves uniques : <b id="sb-count">0</b></div>
+    <div>
+      <span id="sb-student-badge" class="lab" style="margin-right:8px"></span>
+      <button type="button" class="btn g sb-btn-sm" id="sb-reset-btn">Réinitialiser (Admin)</button>
+    </div>
+  </div>
+  <div class="card" id="sb-form-card" style="margin-top:8px;display:none">
+    <div style="font-weight:600;margin-bottom:6px">Première visite : entre ton nom et ta classe</div>
+    <div class="sb-row">
+      <div>
+        <div class="lab">Nom et prénom</div>
+        <input id="sb-name" placeholder="Ex. : Adam" autocomplete="name">
+      </div>
+      <div>
+        <div class="lab">Classe</div>
+        <input id="sb-class" placeholder="Ex. : 4A" autocomplete="off">
+      </div>
+    </div>
+    <button type="button" class="btn" id="sb-save-btn">Valider et commencer</button>
+    <div class="sb-msg" id="sb-msg"></div>
+  </div>
+</div>
+<div id="app"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SB_URL="https://mbjovofzixebrymogsen.supabase.co";
+const SB_KEY="sb_publishable_NDNofRnGzRdG2Gxb8Cg_HA_bVNCQPug";
+const REVISION_ID="4eme-C-dec";
+const ADMIN_PASS="0891";
+const KEY_NAME="sb_student_name_"+REVISION_ID;
+const KEY_CLASS="sb_student_class_"+REVISION_ID;
+const KEY_DEV="sb_device_id";
+let sbClient=null;
+
+function ensureSupabaseClient(cb){
+  if(window.supabase&&window.supabase.createClient){
+    if(!sbClient)sbClient=window.supabase.createClient(SB_URL,SB_KEY);
+    return cb(true);
+  }
+  const s=document.createElement("script");
+  s.src="https://unpkg.com/@supabase/supabase-js@2";
+  s.onload=()=>{
+    if(window.supabase&&window.supabase.createClient){
+      sbClient=window.supabase.createClient(SB_URL,SB_KEY);
+      cb(true);
+    }else cb(false);
+  };
+  s.onerror=()=>cb(false);
+  document.head.appendChild(s);
+}
+
+function getDeviceId(){
+  let id=localStorage.getItem(KEY_DEV);
+  if(!id){
+    id=(crypto.randomUUID?crypto.randomUUID():Date.now()+"-"+Math.random().toString(36).slice(2));
+    localStorage.setItem(KEY_DEV,id);
+  }
+  return id;
+}
+function cleanName(n){
+  return (n||"").trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\s+/g," ");
+}
+function countUniqueRows(rows){
+  if(!Array.isArray(rows)||!rows.length)return 0;
+  const parent=rows.map((_,idx)=>idx);
+  const find=x=>(parent[x]===x?x:(parent[x]=find(parent[x])));
+  const union=(a,b)=>{const ra=find(a),rb=find(b);if(ra!==rb)parent[ra]=rb};
+  const byName=new Map(),byDev=new Map();
+  rows.forEach((r,idx)=>{
+    const nm=cleanName(r.student_name_clean);
+    const dv=String(r.device_id||"");
+    if(nm){if(byName.has(nm))union(idx,byName.get(nm));else byName.set(nm,idx)}
+    if(dv){if(byDev.has(dv))union(idx,byDev.get(dv));else byDev.set(dv,idx)}
+  });
+  const roots=new Set();
+  for(let idx=0;idx<rows.length;idx++)roots.add(find(idx));
+  return roots.size;
+}
+async function refreshCounter(){
+  const el=document.getElementById("sb-count");
+  const msg=document.getElementById("sb-msg");
+  if(!sbClient){if(msg)msg.textContent="SDK Supabase indisponible.";return}
+  const {data,error}=await sbClient.from("revision_participations").select("student_name_clean,device_id").eq("revision_id",REVISION_ID);
+  if(error){if(msg)msg.textContent="Erreur lecture : "+error.message;return}
+  if(el)el.textContent=String(countUniqueRows(data||[]));
+}
+async function syncStudentParticipation(rawName,rawClass){
+  const nmClean=cleanName(rawName);
+  const cls=(rawClass||"").trim();
+  const dv=getDeviceId();
+  const msg=document.getElementById("sb-msg");
+  if(!sbClient||!nmClean)return;
+  const {error}=await sbClient.from("revision_participations").upsert(
+    {revision_id:REVISION_ID,student_name_clean:nmClean,student_class:cls||null,device_id:dv},
+    {onConflict:"revision_id,student_name_clean,device_id",ignoreDuplicates:true}
+  );
+  if(error){if(msg)msg.textContent="Erreur enregistrement : "+error.message;return}
+  await refreshCounter();
+}
+function initStudentBox(){
+  const savedName=localStorage.getItem(KEY_NAME)||"";
+  const savedClass=localStorage.getItem(KEY_CLASS)||"";
+  const formCard=document.getElementById("sb-form-card");
+  const badge=document.getElementById("sb-student-badge");
+  const msg=document.getElementById("sb-msg");
+  const saveBtn=document.getElementById("sb-save-btn");
+  const resetBtn=document.getElementById("sb-reset-btn");
+  getDeviceId();
+  if(savedName.trim()){
+    if(formCard)formCard.style.display="none";
+    if(badge)badge.textContent=savedName+(savedClass?" ("+savedClass+")":"");
+    ensureSupabaseClient(ok=>{if(ok)syncStudentParticipation(savedName,savedClass);else if(msg)msg.textContent="Connexion Supabase impossible."});
+  }else{
+    if(formCard)formCard.style.display="block";
+    ensureSupabaseClient(ok=>{if(ok)refreshCounter();else if(msg)msg.textContent="Connexion Supabase impossible."});
+  }
+  if(saveBtn)saveBtn.onclick=()=>{
+    const nInput=document.getElementById("sb-name");
+    const cInput=document.getElementById("sb-class");
+    const nVal=(nInput?nInput.value:"").trim();
+    const cVal=(cInput?cInput.value:"").trim();
+    if(!nVal||!cVal){if(msg)msg.textContent="Merci d'écrire ton nom et ta classe.";return}
+    ensureSupabaseClient(async ok=>{
+      if(!ok){if(msg)msg.textContent="Connexion Supabase impossible.";return}
+      localStorage.setItem(KEY_NAME,nVal);
+      localStorage.setItem(KEY_CLASS,cVal);
+      if(formCard)formCard.style.display="none";
+      if(badge)badge.textContent=nVal+" ("+cVal+")";
+      await syncStudentParticipation(nVal,cVal);
+    });
+  };
+  if(resetBtn)resetBtn.onclick=()=>{
+    const pwd=prompt("Mot de passe administrateur :");
+    if(pwd!==ADMIN_PASS){alert("Mot de passe incorrect.");return}
+    ensureSupabaseClient(async ok=>{
+      if(!ok||!sbClient){alert("Supabase non initialisé.");return}
+      const {error}=await sbClient.from("revision_participations").delete().eq("revision_id",REVISION_ID);
+      if(error){alert("Erreur lors de la réinitialisation : "+error.message);return}
+      localStorage.removeItem(KEY_NAME);
+      localStorage.removeItem(KEY_CLASS);
+      localStorage.removeItem("sb_progress_"+REVISION_ID);
+      i=0;R=[];show();
+      const nInput=document.getElementById("sb-name");
+      const cInput=document.getElementById("sb-class");
+      if(nInput)nInput.value="";
+      if(cInput)cInput.value="";
+      const el=document.getElementById("sb-count");
+      if(el)el.textContent="0";
+      if(badge)badge.textContent="";
+      if(msg)msg.textContent="";
+      if(formCard)formCard.style.display="block";
+      alert("Compteur remis à zéro. Vous pouvez entrer un nouveau nom.");
+    });
+  };
+}
+
+const fmt=n=>{n=+(+n).toFixed(8);let[s,d]=String(Math.abs(n)).split(".");s=s.replace(/\B(?=(\d{3})+(?!\d))/g,"\u202f");return(n<0?"−":"")+s+(d?","+d:"")};
+const gcd=(a,b)=>b?gcd(b,a%b):a,lcm=(a,b)=>a/gcd(a,b)*b;
+const srt=a=>[...a].sort((x,y)=>x-y);
+const med=a=>{const s=srt(a),n=s.length;return n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2};
+const mean=a=>+(a.reduce((s,v)=>s+v,0)/a.length).toFixed(8);
+const q1f=a=>{const s=srt(a);return med(s.slice(0,Math.floor(s.length/2)))};
+const q3f=a=>{const s=srt(a);return med(s.slice(Math.ceil(s.length/2)))};
+const modes=a=>{const c={};a.forEach(v=>c[v]=(c[v]||0)+1);const m=Math.max(...Object.values(c));return Object.keys(c).filter(k=>c[k]==m).map(Number).sort((x,y)=>x-y)};
+const F=(a,b)=>`<span class="fr"><i>${a}</i><i>${b}</i></span>`;
+const lst=a=>a.map(fmt).join(" ; ");
+const T=(x,y,s=12)=>`<text x='${x}' font-size='${s}' fill='currentColor' stroke='none' text-anchor='middle' y='${y}'>`;
+const nlq=(lo,hi,pts=[],res,sol=[],arrow=0)=>{const S=30,m=22,W=(hi-lo)*S+2*m,X=n=>m+(n-lo)*S;let s=`<svg viewBox='0 0 ${W} 60' style='width:100%;max-width:${W}px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'><line x1='4' y1='28' x2='${W-4}' y2='28'/>`;for(let n=lo;n<=hi;n++)s+=`<line x1='${X(n)}' y1='23' x2='${X(n)}' y2='33'/>${T(X(n),52)}${fmt(n)}</text>`;sol.forEach(n=>s+=`<circle cx='${X(n)}' cy='28' r='7' fill='#2f6fed' stroke='none'/>`);if(arrow)s+=`<text x='${arrow>0?W-9:9}' y='22' text-anchor='middle' font-size='18' fill='currentColor' stroke='none'>…</text>`;pts.forEach((n,k)=>s+=`<circle cx='${X(n)}' cy='28' r='7' fill='${res?(res[k]?"#188a4a":"#c0392b"):"#2f6fed"}' stroke='none'/>`);return s+"</svg>"};
+const nll=(lo,hi,pts,sub=1)=>{const S=28,m=22,W=(hi-lo)*S+2*m,X=v=>m+(v-lo)*S;let s=`<svg viewBox='0 0 ${W} 84' style='width:100%;max-width:${W}px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'><line x1='4' y1='46' x2='${W-4}' y2='46'/>`;for(let k=0;k<=(hi-lo)*sub;k++){const v=lo+k/sub,I=k%sub==0;s+=`<line x1='${X(v)}' y1='${I?40:43}' x2='${X(v)}' y2='${I?52:49}'/>`;if(I)s+=`${T(X(v),74,17)}${fmt(v)}</text>`}pts.forEach(p=>s+=`<circle cx='${X(p.v)}' cy='46' r='5' fill='currentColor' stroke='none'/><text x='${X(p.v)}' y='28' font-size='21' font-weight='700' text-anchor='middle' fill='currentColor' stroke='none'>${p.l}</text>`);return s+"</svg>"};
+const dots=(a,lo,hi)=>{const S=34,m=22,W=(hi-lo)*S+2*m,X=v=>m+(v-lo)*S,c={};a.forEach(v=>c[v]=(c[v]||0)+1);const mx=Math.max(...Object.values(c)),H=mx*16+46;let s=`<svg viewBox='0 0 ${W} ${H}' style='width:100%;max-width:${W}px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'><line x1='4' y1='${H-30}' x2='${W-4}' y2='${H-30}'/>`;for(let v=lo;v<=hi;v++){s+=`<line x1='${X(v)}' y1='${H-34}' x2='${X(v)}' y2='${H-26}'/>${T(X(v),H-8)}${v}</text>`;for(let k=0;k<(c[v]||0);k++)s+=`<circle cx='${X(v)}' cy='${H-42-k*16}' r='6' fill='#2f6fed' stroke='none'/>`}return s+"</svg>"};
+const box=(v,lo,hi,st=1)=>{const S=Math.min(26,300/(hi-lo)),m=22,W=(hi-lo)*S+2*m,X=n=>m+(n-lo)*S;const ok=v.length==5&&v.every(n=>isFinite(n))&&v.every(n=>n>=lo&&n<=hi);let s=`<svg viewBox='0 0 ${W} 90' style='width:100%;max-width:${W}px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'><line x1='4' y1='62' x2='${W-4}' y2='62'/>`;for(let n=lo;n<=hi;n+=st)s+=`<line x1='${X(n)}' y1='58' x2='${X(n)}' y2='66'/>${T(X(n),82)}${n}</text>`;if(ok){const[a,b,c,d,e]=v.map(X);s+=`<line x1='${a}' y1='34' x2='${b}' y2='34'/><line x1='${d}' y1='34' x2='${e}' y2='34'/><line x1='${a}' y1='24' x2='${a}' y2='44'/><line x1='${e}' y1='24' x2='${e}' y2='44'/><rect x='${b}' y='18' width='${Math.max(d-b,0)}' height='32' fill='#2f6fed' fill-opacity='.2' stroke='#2f6fed'/><line x1='${c}' y1='18' x2='${c}' y2='50' stroke='#2f6fed' stroke-width='3'/>`}return s+"</svg>"};
+const hist=(f,lab)=>{const n=f.length,W=Math.max(300,n*58+50),mx=Math.max(4,...f.filter(isFinite)),bw=(W-50)/n;let s=`<svg viewBox='0 0 ${W} 190' style='width:100%;max-width:${W}px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='1.5'><line x1='36' y1='10' x2='36' y2='150'/><line x1='36' y1='150' x2='${W-6}' y2='150'/>`;const sc=130/mx;for(let k=0;k<=4;k++){const v=Math.round(mx*k/4);s+=`<line x1='32' y1='${150-v*sc}' x2='36' y2='${150-v*sc}'/><text x='28' y='${154-v*sc}' text-anchor='end' font-size='11' fill='currentColor' stroke='none'>${v}</text>`}f.forEach((v,k)=>{const h=isFinite(v)?Math.max(0,v)*sc:0;s+=`<rect x='${36+k*bw}' y='${150-h}' width='${bw}' height='${h}' fill='#2f6fed' fill-opacity='.45' stroke='#2f6fed'/>${T(36+k*bw+bw/2,168)}${lab[k]}</text>`});return s+"</svg>"};
+const venn=(L,I2,R,la,lb)=>`<svg viewBox='0 0 300 130' style='width:100%;max-width:320px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'><ellipse cx='100' cy='70' rx='82' ry='46'/><ellipse cx='200' cy='70' rx='82' ry='46'/>${T(100,22,13)}${la}</text>${T(200,22,13)}${lb}</text><text x='62' y='76' text-anchor='middle' font-size='20' fill='currentColor' stroke='none'>${L.join("  ")}</text><text x='150' y='76' text-anchor='middle' font-size='20' fill='currentColor' stroke='none'>${I2.join("  ")}</text><text x='238' y='76' text-anchor='middle' font-size='20' fill='currentColor' stroke='none'>${R.join("  ")}</text></svg>`;
+const gr=(x0,x1,y0,y1,pts,res,fn)=>{const S=36,m=30,W=(x1-x0)*S+2*m,H=(y1-y0)*S+2*m,X=n=>m+(n-x0)*S,Y=n=>H-m-(n-y0)*S;let s=`<svg viewBox='0 0 ${W} ${H}' style='width:100%;max-width:${W}px;display:block;margin:8px auto' fill='none' stroke-width='1'>`;for(let a=x0;a<=x1;a++)s+=`<line x1='${X(a)}' y1='${Y(y0)}' x2='${X(a)}' y2='${Y(y1)}' stroke='var(--b)'/>${T(X(a),Y(y0)+17,11)}${a}</text>`;for(let b=y0;b<=y1;b++)s+=`<line x1='${X(x0)}' y1='${Y(b)}' x2='${X(x1)}' y2='${Y(b)}' stroke='var(--b)'/><text x='${X(x0)-7}' y='${Y(b)+4}' text-anchor='end' font-size='11' fill='currentColor' stroke='none'>${b}</text>`;s+=`<path d='M${X(x0)},${Y(y1)}V${Y(y0)}H${X(x1)}' stroke='currentColor' stroke-width='2'/>`;if(fn){const q=[];for(let a=x0;a<=x1;a++){const b=fn(a);if(b>=y0&&b<=y1)q.push(X(a)+","+Y(b))}s+=`<polyline points='${q.join(" ")}' stroke='#188a4a' stroke-dasharray='5 4' stroke-width='2'/>`}pts.forEach((p,k)=>s+=`<circle cx='${X(p[0])}' cy='${Y(p[1])}' r='7' fill='${res?(res[k]?"#188a4a":"#c0392b"):(fn?"#188a4a":"#2f6fed")}' stroke='none'/>`);return s+"</svg>"};
+const tb=(xs,ys,a="x",b="y")=>`<table class="am"><tr><th>${a}</th>${xs.map(v=>`<td>${fmt(v)}</td>`).join("")}</tr><tr><th>${b}</th>${ys.map(v=>`<td>${typeof v=="number"?fmt(v):v}</td>`).join("")}</tr></table>`;
+const dec=x=>(String(x).split(".")[1]||"").length;
+const mul=(a,b)=>{const da=dec(a),db=dec(b);return +(Math.round(a*10**da)*Math.round(b*10**db)/10**(da+db)).toFixed(da+db)};
+const parts=x=>{const d=dec(x),s=String(Math.round(x*10**d)),o=[];for(let i=0;i<s.length;i++)if(s[i]!="0")o.push(+(s[i]*10**(s.length-1-i-d)).toFixed(d));return o};
+const fp=n=>fmt(n).replace(/\u202f/g," ");
+const am=(a,b,blank)=>{const R=parts(a),C=parts(b);return `<table class="am"><tr><th></th>${C.map(c=>`<th>${fmt(c)}</th>`).join("")}</tr>${R.map(r=>`<tr><th>${fmt(r)}</th>${C.map(c=>`<td>${blank?"?":fmt(mul(r,c))}</td>`).join("")}</tr>`).join("")}</table>`};
+const addc=T=>{const S=T.reduce((s,v)=>s+v,0),L=T.map(fp),w=Math.max(...L.map(x=>x.length),fp(S).length)+2;return `<pre class="alg">${L.map((x,k)=>(k?"+ ":"  ")+x.padStart(w-2)).join("\n")}\n${"─".repeat(w)}\n  ${fp(S).padStart(w-2)}</pre>`};
+const amP=(a,b)=>{const R=parts(a),C=parts(b),T=R.map(r=>C.reduce((s,c)=>s+mul(r,c),0));const hd=`<tr><th></th>${C.map((c,k)=>`${k?"<th></th>":""}<th>${fmt(c)}</th>`).join("")}<th></th><th></th></tr>`;const rows=R.map((r,j)=>`<tr><th>${fmt(r)}</th>${C.map((c,k)=>`${k?"<td class='op'>+</td>":""}<td>${fmt(mul(r,c))}</td>`).join("")}<td class='op'>=</td><td><b>${fmt(+T[j].toFixed(8))}</b></td></tr>`).join("");return `<table class="am">${hd}${rows}</table>`+addc(T.map(v=>+v.toFixed(8)))};
+const alg=(a,b)=>{const A=String(a).replace(".",","),B=String(b).replace(".",","),w=Math.max(A.length,B.length+2);return `<pre class="alg">${A.padStart(w)}\n× ${B.padStart(w-2)}\n${"─".repeat(w)}</pre>`};
+const dfig=(a,b)=>{let r=a;const P=parts(a/b);const bx=P.map(p=>{const s=b*p,n=r-s,w=Math.max(fp(r).length,fp(s).length+2),t=`<div class="dbox"><pre>${fp(r).padStart(w)}\n− ${fp(s).padStart(w-2)}\n${"─".repeat(w)}\n${fp(n).padStart(w)}</pre></div>`;r=n;return t}).join("");return `<div class="dfig"><div class="dtop">${P.map(fmt).join(" + ")} = ${fmt(a/b)}</div><div class="dboxes">${bx}</div></div>`};
+const edv=(a,b)=>{const P=parts(a/b);return "Modèle d’aire : on cherche le quotient par parties~"+P.map(p=>`${b} × ${fmt(p)} = ${fmt(b*p)}`).join("~")+"~Soustractions successives :"+dfig(a,b)+`~Quotient : ${P.map(fmt).join(" + ")} = ${fmt(a/b)}`};
+const edm=(a,b)=>{const da=dec(a),db=dec(b),A=Math.round(a*10**da),B=Math.round(b*10**db),k=da+db;let t=String(A*B);while(k>0&&t.length<=k)t="0"+t;const p=k?t.slice(0,-k)+","+t.slice(-k):t;return `On ignore les virgules : ${fmt(A)} × ${fmt(B)} = ${fmt(A*B)}~Chiffres après la virgule : ${da} + ${db} = ${k}~On place la virgule : ${p}${p!=fmt(mul(a,b))?" = "+fmt(mul(a,b)):""}`};
+const sc=x=>Math.round(x*1000),dg=n=>String(n).padStart(5,"0").split("").map(Number);
+const pvt=(a,b,op,blank)=>{const A=sc(a),B=sc(b),Rr=op=="+"?A+B:A-B,dc=Math.max(dec(a),dec(b));const row=(n,d,l)=>{const g=dg(n);return `<tr><th>${l}</th><td>${g[0]?g[0]:""}</td><td>${g[1]}</td><td class="op">,</td>${[2,3,4].map(k=>`<td>${k-2<d?g[k]:""}</td>`).join("")}</tr>`};const rr=blank?`<tr><th></th><td>?</td><td>?</td><td class="op">,</td><td>?</td><td>?</td><td>?</td></tr>`:row(Rr,dc,"=");return `<table class="am pv"><tr><th></th><th>D</th><th>U</th><th></th><th>Dix.</th><th>Cent.</th><th>Mill.</th></tr>${row(A,dec(a),"")}${row(B,dec(b),op)}${rr}</table>`};
+const pvf=(a,b,op)=>{const Rr=op=="+"?sc(a)+sc(b):sc(a)-sc(b),g=dg(Rr),L=["Dizaines de milliers","Milliers","Centaines de milliers","Dizaines (D)","Unités (U)"];const L5=["Dizaines (D)","Unités (U)","Dixièmes","Centièmes","Millièmes"],s=g[0]?0:1;return{a:g.slice(s),f:L5.slice(s),r:Rr/1000}};
+const PV=(a,b,op,intro)=>{const r=pvf(a,b,op);return I(`${intro} : [[${fmt(a)} ${op=="+"?"+":"−"} ${fmt(b)}]]${pvt(a,b,op,1)}Écris chaque chiffre du résultat dans sa colonne.`,r.a,`On aligne les virgules : chaque chiffre est dans sa colonne~On ${op=="+"?"additionne":"soustrait"} colonne par colonne, en partant des millièmes (avec ${op=="+"?"retenues":"échanges"})${pvt(a,b,op,0)}Résultat : ${fmt(r.r)}`,r.f)};
+const gsvg=cls=>{const C={1:["#2f6fed",.4],2:["#f59e0b",.4],3:["#8b5cf6",.65]};let s=`<svg viewBox='0 0 224 224' style='width:100%;max-width:240px;display:block;margin:8px auto' fill='none' stroke-width='1'>`;cls.forEach((c,k)=>{if(c)s+=`<rect x='${2+(k%10)*22}' y='${2+Math.floor(k/10)*22}' width='22' height='22' fill='${C[c][0]}' fill-opacity='${C[c][1]}' stroke='none'/>`});for(let k=0;k<=10;k++)s+=`<line x1='${2+k*22}' y1='2' x2='${2+k*22}' y2='222' stroke='currentColor' opacity='.5'/><line x1='2' y1='${2+k*22}' x2='222' y2='${2+k*22}' stroke='currentColor' opacity='.5'/>`;return s+`<rect x='2' y='2' width='220' height='220' stroke='currentColor' stroke-width='2'/></svg>`};
+const gAdd=(a,b)=>{const A=Math.round(a*100),B=Math.round(b*100);return gsvg(Array.from({length:100},(_,k)=>k<A?1:k<A+B?2:0))};
+const gSub=(a,b)=>{const A=Math.round(a*100),B=Math.round(b*100);return gsvg(Array.from({length:100},(_,k)=>k<A-B?1:k<A?2:0))};
+const gMul=(a,b)=>{const Rw=Math.round(b*10);if(a<=1){const Cl=Math.round(a*10);return gsvg(Array.from({length:100},(_,k)=>(k%10<Cl?1:0)+(Math.floor(k/10)<Rw?2:0)))}const Cl=Math.round((a-1)*10);return gsvg(Array.from({length:100},(_,k)=>1+(Math.floor(k/10)<Rw?2:0)))+gsvg(Array.from({length:100},(_,k)=>(k%10<Cl?1:0)+(Math.floor(k/10)<Rw?2:0)))};
+const gi=n=>Array.from({length:n},(_,g)=>`<svg viewBox='0 0 224 224' style='width:100%;max-width:300px;display:block;margin:8px auto' stroke='currentColor' stroke-width='1'>${Array.from({length:100},(_,k)=>`<rect data-i="${g*100+k}" x='${2+(k%10)*22}' y='${2+Math.floor(k/10)*22}' width='22' height='22' fill='transparent' stroke-opacity='.5'/>`).join("")}</svg>`).join("");
+const bar=(top,l,r)=>`<svg viewBox='0 0 300 100' style='width:100%;max-width:320px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'><rect x='10' y='8' width='280' height='34'/>${T(150,31,16)}${top}</text><rect x='10' y='54' width='160' height='34'/>${T(90,77,15)}${l}</text><rect x='170' y='54' width='120' height='34'/>${T(230,77,15)}${r}</text></svg>`;
+const RG=(v,lo,hi)=>({v,lo,hi,s:"environ "+fmt(v),t:String(v)});
+const MF=(q,o,s,a,e)=>({t:"mf",q,o,s,a:[a],e});
+const EQ=(root,vars,s,rq)=>({eq:1,root,vars,s,t:s,rq});
+const RW=(w,h,lw,lh)=>{const S=Math.min(150/w,110/h),W=w*S,H=h*S,x0=44,y0=24;return `<svg viewBox='0 0 ${W+88} ${H+56}' style='width:100%;max-width:${W+88}px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'><rect x='${x0}' y='${y0}' width='${W}' height='${H}' fill='#2f6fed' fill-opacity='.18'/>${T(x0+W/2,17,13)}${lw}</text>${T(x0+W/2,y0+H+17,13)}${lw}</text>${T(20,y0+H/2+4,13)}${lh}</text>${T(x0+W+24,y0+H/2+4,13)}${lh}</text></svg>`};
+const GC=(c,r)=>{let s=`<svg viewBox='0 0 ${c*26+4} ${r*26+4}' style='width:100%;max-width:${c*26+4}px;display:block;margin:8px auto' fill='#2f6fed' fill-opacity='.25' stroke='currentColor' stroke-width='1.5'>`;for(let i=0;i<r;i++)for(let j=0;j<c;j++)s+=`<rect x='${2+j*26}' y='${2+i*26}' width='26' height='26'/>`;return s+"</svg>"};
+const ARR=(r,c)=>{let s=`<svg viewBox='0 0 ${c*30+4} ${r*30+4}' style='width:100%;max-width:${c*30+4}px;display:block;margin:8px auto' stroke='currentColor' stroke-width='1.5'>`;for(let i=0;i<r;i++)for(let j=0;j<c;j++)s+=`<rect x='${2+j*30}' y='${2+i*30}' width='30' height='30' fill='#d946ef' fill-opacity='.45'/>`;return s+"</svg>"};
+const POLY=(pts,labs,k)=>{const mx=Math.max(...pts.map(p=>p[0])),my=Math.max(...pts.map(p=>p[1])),m=44;const X=v=>m+v*k,Y=v=>m+v*k;return `<svg viewBox='0 0 ${mx*k+2*m} ${my*k+2*m}' style='width:100%;max-width:${mx*k+2*m}px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'><polygon points='${pts.map(p=>X(p[0])+","+Y(p[1])).join(" ")}' fill='#2f6fed' fill-opacity='.18'/>${labs.map(l=>`${T(X(l[0]),Y(l[1]),13)}${l[2]}</text>`).join("")}</svg>`};
+const dfigR=(a,b)=>{let r=a;const q=Math.floor(a/b),P=parts(q);const bx=P.map(p=>{const s=b*p,n=r-s,w=Math.max(fp(r).length,fp(s).length+2),t=`<div class="dbox"><pre>${fp(r).padStart(w)}\n− ${fp(s).padStart(w-2)}\n${"─".repeat(w)}\n${fp(n).padStart(w)}</pre></div>`;r=n;return t}).join("");return `<div class="dfig"><div class="dtop">${P.map(fmt).join(" + ")} = ${fmt(q)}${a%b?" , reste "+(a%b):""}</div><div class="dboxes">${bx}</div></div>`};
+const edvR=(a,b)=>{const q=Math.floor(a/b),P=parts(q);return "Quotients partiels : on cherche le quotient par parties~"+P.map(p=>`${b} × ${fmt(p)} = ${fmt(b*p)}`).join("~")+"~Soustractions successives :"+dfigR(a,b)+`~Quotient : ${P.map(fmt).join(" + ")} = ${fmt(q)}${a%b?" ; reste : "+(a%b):""}~Vérification : ${fmt(q)} × ${b}${a%b?" + "+(a%b):""} = ${fmt(a)} ✓`};
+const GX=(q,a,ng,e)=>({t:"gx",q,a,ng,e});
+const M=(q,o,a,e)=>({t:"m",q,o,a,e}),MSel=(q,o,a,e)=>({t:"ms",q,o,a,e});
+const I=(q,a,e,f,x)=>Object.assign({t:"i",q,a,e,f},x||{});
+const O3=(q,p,ex,e,x)=>Object.assign({t:"o",q,p,ex,e},x||{});
+const NN=(q,p,lo,hi,e)=>({t:"n",q,p,lo,hi,e});
+const GG=(q,fn,r,e)=>({t:"g",q,fn,r,e});
+const OR=(q,vals,labs,dir,e)=>{const it=vals.map((v,k)=>({l:labs[k],v})),ord=vals.map((v,k)=>k).sort((a,b)=>dir*(vals[a]-vals[b]));return{t:"or",q,it,ord,e}};
+const FR=(v,s)=>({fr:v,s,t:s,need:1});
+const EX=(fn,vars,s,lhs)=>({ex:fn,vars,lhs,s,t:s});
+const LS=a=>({list:a,s:a.map(fmt).join(" ; "),t:a.join(", ")});
+const sol=(lo,hi,p)=>{const a=[];for(let n=lo;n<=hi;n++)if(p(n))a.push(n);return a};
+const RQ=/[×*·]/;
+const Lq=POLY([[0,0],[12,0],[12,9],[5,9],[5,4],[0,4]],[[6,-0.8,"12 cm"],[13.9,4.7,"9 cm"],[-1.8,2,"4 cm"],[2.5,5.3,"5 cm"]],14);
+const Le=POLY([[0,0],[12,0],[12,9],[5,9],[5,4],[0,4]],[[6,-0.8,"12 cm"],[13.9,4.7,"9 cm"],[-1.8,2,"4 cm"],[2.5,5.3,"5 cm"],[8.5,9.9,"7 cm"],[3.2,6.9,"5 cm"]],14);
+const Sq=POLY([[0,0],[9,0],[9,3],[6,3],[6,6],[3,6],[3,9],[0,9]],[[4.5,-0.5,"9 m"],[-1,4.7,"9 m"],[9.9,1.7,"3 m"],[7.5,3.8,"3 m"],[6.7,4.8,"3 m"],[4.5,6.8,"3 m"],[3.7,7.8,"3 m"],[1.5,9.8,"3 m"]],24);
+const Se=Sq;
+const RC=(x,y,w,h,c)=>`<rect x='${x}' y='${y}' width='${w}' height='${h}' fill='${c}' fill-opacity='.35' stroke='${c}'/>`;
+const L2=`<svg viewBox='0 0 320 250' style='width:100%;max-width:320px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'>${RC(50,30,216,72,"#2f6fed")}${RC(140,102,126,90,"#f08c00")}${T(158,20,13)}12 cm</text>${T(25,70,13)}4 cm</text>${T(95,120,13)}5 cm</text>${T(118,152,13)}5 cm</text>${T(203,210,13)}7 cm</text>${T(292,115,13)}9 cm</text>${T(158,71,13)}Rectangle 1</text>${T(203,152,13)}Rectangle 2</text></svg>`;
+const TAP=`<svg viewBox='0 0 220 170' style='width:100%;max-width:260px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'>${[0,1,2,3,4,5,6,7,8,9,10,11].map(k=>RC(30+40*(k%4),10+40*Math.floor(k/4),40,40,"#2f6fed")).join("")}${T(110,152,13)}4 cm</text>${T(208,74,13)}3 cm</text></svg>`;
+const ESC=`<svg viewBox='0 0 310 290' style='width:100%;max-width:310px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'>${RC(50,30,72,216,"#2f6fed")}${RC(122,30,72,144,"#f08c00")}${RC(194,30,72,72,"#2f9e44")}${T(158,20,13)}9 m</text>${T(28,142,13)}9 m</text>${T(287,70,13)}3 m</text>${T(230,120,13)}3 m</text>${T(213,143,13)}3 m</text>${T(158,192,13)}3 m</text>${T(141,215,13)}3 m</text>${T(86,264,13)}3 m</text>${T(86,142,14)}R1</text>${T(158,106,14)}R2</text>${T(230,71,14)}R3</text></svg>`;
+const B40=`<svg viewBox='0 0 300 100' style='width:100%;max-width:320px;display:block;margin:8px auto' fill='none' stroke='currentColor' stroke-width='2'><rect x='10' y='8' width='280' height='34'/>${T(150,31,16)}40</text>${[0,1,2,3,4].map(k=>`<rect x='${10+56*k}' y='54' width='56' height='34'/>${T(38+56*k,77,15)}8</text>`).join("")}</svg>`;
+const Q0=[
+M("La meilleure unité pour mesurer la distance entre Le Caire et Alexandrie est ......",["le millimètre","le centimètre","le mètre","le kilomètre"],3,"Le Caire et Alexandrie sont à des centaines de kilomètres~La meilleure unité pour une grande distance est le kilomètre"),
+M("[[50 kg = ...... grammes]]",["500 000","50 000","5 000","500"],1,"1 kg = 1 000 g~50 × 1 000 = 50 000 g"),
+M("[[60 000 millilitres = ...... litres]]",["6 000","600","60","6"],2,"1 litre = 1 000 millilitres~60 000 ÷ 1 000 = 60 litres"),
+M("[[2 jours et 18 heures = ...... heures]]",["20","48","66","90"],2,"1 jour = 24 heures~2 jours = 48 heures ; 48 + 18 = 66 heures"),
+M("Le carré dont la longueur du côté est S ; son périmètre ......",["2 × S","4 × S","S + S","S × S"],1,"Un carré a 4 côtés égaux~Périmètre = S + S + S + S = 4 × S"),
+M("Un rectangle de longueur L et de largeur W ; son aire = ......",["L + W","2 × (L + W)","L × W","(2 × L) + W"],2,"L’aire d’un rectangle est égale à la longueur multipliée par la largeur : L × W"),
+I("Convertis dans l’unité indiquée à l’aide du modèle de barres : 572 cm"+bar("572 cm","…… m","…… cm"),[5,72],"100 cm = 1 m~572 cm = 500 cm + 72 cm = 5 m et 72 cm"+bar("572 cm","5 m","72 cm"),["Mètres","Centimètres"]),
+I("Convertis dans l’unité indiquée à l’aide du modèle de barres : 6 m 48 cm = …… cm"+bar("…… cm","6 m","48 cm"),[648],"6 m = 600 cm~600 cm + 48 cm = 648 cm"+bar("648 cm","6 m","48 cm")),
+I("Convertis dans les unités indiquées à l’aide du modèle de barres : 5 280 g"+bar("5 280 g","…… kg","…… g"),[5,280],"1 000 g = 1 kg~5 280 g = 5 000 g + 280 g = 5 kg et 280 g"+bar("5 280 g","5 kg","280 g"),["Kilogrammes","Grammes"]),
+I("Convertis dans l’unité indiquée à l’aide du modèle de barres : 9 L 85 mL = …… mL"+bar("…… mL","9 L","85 mL"),[9085],"9 L = 9 000 mL~9 000 mL + 85 mL = 9 085 mL"+bar("9 085 mL","9 L","85 mL")),
+I("Dans une des colonies, les fourmis ouvrières faisaient 240 siestes par jour, d’une minute chacune. Combien d’heures les fourmis ouvrières passaient-elles à faire la sieste ?",[4],"Durée totale : 240 × 1 minute = 240 minutes~1 heure = 60 minutes~240 ÷ 60 = 4 heures"),
+I("Résous le problème ; puis écris la nouvelle heure : [[5:20 + 3:45]]",[9,5],"Minutes : 20 + 45 = 65 minutes = 1 heure et 5 minutes~Heures : 5 + 3 + 1 = 9~La nouvelle heure est 9:05",["Heures","Minutes"]),
+I("Résous le problème ; puis écris la nouvelle heure : [[4:50 + 40 minutes]]",[5,30],"Minutes : 50 + 40 = 90 minutes = 1 heure et 30 minutes~Heures : 4 + 1 = 5~La nouvelle heure est 5:30",["Heures","Minutes"]),
+I("Résous le problème : [[10:40 AM − 4:25 AM]]. Écris la durée écoulée.",[6,15],"Heures : 10 − 4 = 6 heures~Minutes : 40 − 25 = 15 minutes~La durée est 6 heures et 15 minutes",["Heures","Minutes"]),
+I("Un aquarium a une capacité de 120 litres et 45 000 millilitres d’eau y ont été versés. Combien de litres d’eau faut-il utiliser pour remplir complètement l’aquarium ?",[45,75],"Étape 1 : 45 000 mL = 45 000 ÷ 1 000 = 45 litres~Étape 2 : 120 − 45 = 75 litres",["Étape 1 : eau versée en litres","Étape 2 : litres qui manquent"],{pf:1}),
+I("Shaza a acheté un morceau de tissu de 24 mètres de long et elle souhaite le couper en 6 morceaux de même longueur. Quelle doit être la longueur de chaque morceau en mètres ? Quelle est la longueur de chaque morceau en centimètres ?",[4,400],"Longueur de chaque morceau : 24 ÷ 6 = 4 mètres~1 mètre = 100 cm : 4 × 100 = 400 centimètres",["Longueur en mètres","Longueur en centimètres"],{pf:1}),
+MF("Calcule le périmètre du rectangle ci-contre en utilisant deux règles différentes : choisis les 2 bonnes règles, puis écris le périmètre (en cm)."+RW(6,4,"6 cm","4 cm"),["L + l + L + l","2 × (L + l)","L × l","4 × L"],[0,1],20,"Règle 1 : on additionne les quatre côtés : 6 + 4 + 6 + 4 = 20 cm~Règle 2 : 2 × (L + l) = 2 × (6 + 4) = 2 × 10 = 20 cm~L × l est la règle de l’aire, et 4 × L ne convient que pour un carré"),
+MF("Calcule le périmètre du rectangle ci-contre en utilisant deux règles différentes : choisis les 2 bonnes règles, puis écris le périmètre (en m)."+RW(14,5,"14 m","5 m"),["L × l","2 × (L + l)","L + l + L + l","2 × L"],[1,2],38,"Règle 1 : on additionne les quatre côtés : 14 + 5 + 14 + 5 = 38 m~Règle 2 : 2 × (L + l) = 2 × (14 + 5) = 2 × 19 = 38 m~L × l est la règle de l’aire"),
+MF("Calcule le périmètre du carré ci-contre en utilisant deux règles différentes : choisis les 2 bonnes règles, puis écris le périmètre (en cm)."+RW(8,8,"8 cm","8 cm"),["côté + côté + côté + côté","côté × côté","4 × côté","2 × côté"],[0,2],32,"Règle 1 : on additionne les quatre côtés : 8 + 8 + 8 + 8 = 32 cm~Règle 2 : 4 × côté = 4 × 8 = 32 cm~côté × côté est la règle de l’aire"),
+I("Trouve l’aire de la figure ci-contre (chaque carré représente 1 cm²) :"+GC(6,5),[30],"On compte les carrés : 6 colonnes et 5 lignes~Aire = 6 × 5 = 30 cm²"),
+I("Trouve l’aire du rectangle ci-contre (en cm²) :"+RW(9,3,"9 cm","3 cm"),[27],"Aire = longueur × largeur~9 × 3 = 27 cm²"),
+MSel("Tu as 12 carrés de tapis, chacun d’un côté de 1 cm, à disposer sur le sol en forme de rectangle. Choisis les 3 dispositions possibles (longueur × largeur) :",["1 × 12","2 × 6","3 × 4","5 × 3","4 × 4","7 × 2"],[0,1,2],"Le produit des deux dimensions doit être égal à 12~1 × 12 = 12 ; 2 × 6 = 12 ; 3 × 4 = 12 ✓~5 × 3 = 15 ; 4 × 4 = 16 ; 7 × 2 = 14 : ces dispositions n’utilisent pas 12 carrés"),
+I("Pour la disposition 3 × 4 des 12 carrés de tapis (chaque carré a 1 cm de côté), quel est le périmètre et l’aire ?",[14,12],"Périmètre = 2 × (3 + 4) = 2 × 7 = 14 cm~Aire = 3 × 4 = 12 cm²"+TAP,["Périmètre (cm)","Aire (cm²)"]),
+I("Trouve la valeur de a en utilisant le périmètre donné ; puis calcule l’aire : rectangle de côtés a et 5 m, périmètre = 28 m"+RW(9,5,"a m","5 m"),[9,45],"Périmètre = 2 × (a + 5) = 28~a + 5 = 28 ÷ 2 = 14 ; a = 14 − 5 = 9 m~Aire = 9 × 5 = 45 m²",["Valeur de a (m)","Aire (m²)"]),
+I("Trouve la valeur de a en utilisant le périmètre donné ; puis calcule l’aire : carré de côté a cm, périmètre = 36 cm"+RW(8,8,"a cm","a cm"),[9,81],"Périmètre = 4 × a = 36~a = 36 ÷ 4 = 9 cm~Aire = 9 × 9 = 81 cm²",["Valeur de a (cm)","Aire (cm²)"]),
+I("Trouve la valeur de a en utilisant l’aire donnée ; puis calcule le périmètre : carré de côté a cm, aire = 49 cm²"+RW(8,8,"a cm","a cm"),[7,28],"Aire = a × a = 49 ; 7 × 7 = 49, donc a = 7 cm~Périmètre = 4 × 7 = 28 cm",["Valeur de a (cm)","Périmètre (cm)"]),
+I("Trouve la valeur de a en utilisant l’aire donnée ; puis calcule le périmètre : rectangle de côtés 6 m et a m, aire = 42 m²"+RW(9,6,"a m","6 m"),[7,26],"Aire = 6 × a = 42~a = 42 ÷ 6 = 7 m~Périmètre = 2 × (6 + 7) = 2 × 13 = 26 m",["Valeur de a (m)","Périmètre (m)"]),
+I("Trouve le périmètre et l’aire de la figure suivante :"+Lq,[42,83],"On complète les côtés : 12 − 5 = 7 cm (en bas) et 9 − 4 = 5 cm (marche verticale)~On partage la figure en deux rectangles :"+L2+"~Périmètre = 12 + 9 + 7 + 5 + 5 + 4 = 42 cm (ou 2 × (12 + 9) = 42 cm)~<b style='color:#2f6fed'>Aire du rectangle 1 (bleu) = 12 × 4 = 48 cm²</b>~<b style='color:#d9730d'>Aire du rectangle 2 (orange) = 7 × 5 = 35 cm²</b>~Aire totale = 48 + 35 = 83 cm²",["Périmètre (cm)","Aire (cm²)"]),
+I("Trouve le périmètre et l’aire de la figure suivante :"+Sq,[36,54],"Tous les côtés des marches mesurent 3 m~On partage la figure en trois rectangles :"+ESC+"~Périmètre = 9 + 3 + 3 + 3 + 3 + 3 + 3 + 9 = 36 m (ou 2 × (9 + 9) = 36 m)~<b style='color:#2f6fed'>Aire du rectangle R1 (bleu) = 9 × 3 = 27 m²</b>~<b style='color:#d9730d'>Aire du rectangle R2 (orange) = 6 × 3 = 18 m²</b>~<b style='color:#2b8a3e'>Aire du rectangle R3 (vert) = 3 × 3 = 9 m²</b>~Aire totale = 27 + 18 + 9 = 54 m²",["Périmètre (m)","Aire (m²)"]),
+I("Utilise des modèles de barres ou les faits de multiplication pour comparer les nombres : 63 et 9. [[63 est égal à ...... fois 9]]"+bar("63","9","?"),[7],"63 ÷ 9 = 7~Vérification : 7 × 9 = 63"),
+I("Utilise des modèles de barres ou les faits de multiplication pour comparer les nombres : 40 et 8. [[40 est égal à ...... fois 8]]",[5],"Modèle de barres : 40 contient 5 fois 8"+B40+"~40 ÷ 8 = 5~Vérification : 5 × 8 = 40"),
+I("Écris une équation pour représenter la phrase numérique à comparer (utilise la lettre n pour le nombre inconnu) : Un nombre est égal à 10 fois le nombre 7",[EQ(70,["n"],"n = 10 × 7",RQ)],"« Un nombre » est la lettre n~« égal à 10 fois le nombre 7 » : 10 × 7~L’équation est n = 10 × 7 (n = 70)",null,{kk:["n","=","×"]}),
+I("Écris une équation pour représenter la phrase numérique à comparer (utilise la lettre n pour le nombre inconnu) : 56 est égal à 7 fois un nombre",[EQ(8,["n"],"56 = 7 × n",RQ)],"« 56 est égal à » : 56 = ...~« 7 fois un nombre » : 7 × n~L’équation est 56 = 7 × n (n = 8)",null,{kk:["n","=","×"]}),
+I("Écris une équation pour représenter la phrase numérique à comparer (utilise la lettre n pour le nombre inconnu) : Un nombre est le double du nombre 9",[EQ(18,["n"],"n = 2 × 9",RQ)],"« Le double » signifie 2 fois~L’équation est n = 2 × 9 (n = 18)",null,{kk:["n","=","×"]}),
+I("Écris l’équation de multiplication qui représente le problème suivant en utilisant la lettre n pour le nombre inconnu, puis résous-la : Ziad a économisé 20 livres en deux jours, et il a continué à économiser jusqu’à ce que sa somme soit dix fois supérieure. Combien Ziad possède-t-il maintenant ?",[EQ(200,["n"],"20 × 10 = n",RQ),200],"La somme finale est 10 fois 20 livres : 20 × 10 = n~n = 200 livres",["Équation","Somme de Ziad"],{kk:["n","=","×"],pf:1}),
+I("Lis et représente par une équation (avec la lettre y), puis résous-la : Omar a économisé 18 livres, et son frère Youssef a économisé 4 fois ce montant. Combien de livres Youssef a-t-il économisé ?",[EQ(72,["y"],"18 × 4 = y",RQ),72],"Youssef a 4 fois le montant d’Omar : 18 × 4 = y~y = 72 livres",["Équation","Livres de Youssef"],{kk:["y","=","×"],pf:1}),
+I("Lis et représente par une équation (avec la lettre a), puis résous-la : Il y a 24 sièges dans le bus et 6 dans la voiture. Combien de fois le nombre de sièges dans le bus est-il égal au nombre de sièges dans la voiture ?",[EQ(4,["a"],"6 × a = 24",RQ),4],"Le nombre de sièges du bus est a fois celui de la voiture : 6 × a = 24~a = 24 ÷ 6 = 4 fois",["Équation","Nombre de fois"],{kk:["a","=","×"],pf:1}),
+MSel("Amal a 36 livres. Choisis les 2 équations qui utilisent la propriété commutative de la multiplication pour représenter deux manières dont elle peut organiser ses livres :",["6 × 6 = 36","4 × 9 = 36","9 × 4 = 36","4 + 9 = 36"],[1,2],"La propriété commutative : on change l’ordre des facteurs, le produit ne change pas~4 × 9 = 36 et 9 × 4 = 36 ✓ (4 rangées de 9 livres ou 9 rangées de 4 livres)~6 × 6 n’est pas un changement d’ordre ; 4 + 9 est une addition"),
+M("Utilise la propriété commutative de la multiplication pour choisir l’équation qui représente le tableau suivant :"+ARR(3,5),["3 × 5 = 15 et 5 × 3 = 15","3 + 5 = 8","3 × 5 = 8","5 × 5 = 25"],0,"Le tableau a 3 rangées et 5 colonnes : 3 × 5 = 15 carrés~Propriété commutative : 5 × 3 = 15 aussi")
+];
+
+const ORD=[15,11,7,9,6,31,12,19,27,32,20,0,33,14,22,3,34,21,18,24,8,23,2,30,10,35,13,38,26,5,37,36,29,28,4,17,25,1,16];const Q=ORD.map(k=>Q0[k]);
+let i=0,R=[],sel=-1,cur=null,P=[],MS=new Set(),SQ=[],GS=new Set();
+const $=s=>document.querySelector(s),app=$("#app");
+const num=s=>parseFloat(String(s).replace(/\s/g,"").replace(",",".").replace("−","-"));
+const ev=(s,env)=>{let p=0;const pk=()=>s[p],nx=()=>s[p++];const ex=()=>{let v=tm();while(pk()=="+"||pk()=="-"){const o=nx(),r=tm();v=o=="+"?v+r:v-r}return v};const tm=()=>{let v=fc();while(pk()=="*"||pk()=="/"){const o=nx(),r=fc();v=o=="*"?v*r:v/r}return v};const fc=()=>{if(pk()=="-"){nx();return -fc()}if(pk()=="("){nx();const v=ex();if(nx()!=")")throw 0;return v}if(/[a-z]/.test(pk()||"")){const c=nx();if(!(c in env))throw 0;return env[c]}let t="";while(/[0-9.]/.test(pk()||""))t+=nx();if(!t)throw 0;return parseFloat(t)};const v=ex();if(p<s.length)throw 0;return v};
+const exok=(s,a)=>{if(a.rq&&!a.rq.test(String(s).replace(/\s/g,"")))return false;s=String(s).toLowerCase().replace(/\s/g,"").replace(/[×·]/g,"*").replace(/÷/g,"/").replace(/−/g,"-").replace(/,/g,".");if(a.lhs){const l=a.lhs.toLowerCase()+"=";if(s.startsWith(l))s=s.slice(l.length);else if(s.includes("="))return false}const V=a.vars.map(v=>v.toLowerCase()),vv=V.join("");if(!new RegExp("^[0-9.+\\-*/()"+vv+"]+$").test(s))return false;s=s.replace(new RegExp("([0-9)])(?=["+vv+"(])","g"),"$1*").replace(new RegExp("(["+vv+"])(?=[0-9"+vv+"(])","g"),"$1*");try{return[1,2,3,5,7].every(t=>{const env={};V.forEach((v,k)=>env[v]=t+k);return Math.abs(ev(s,env)-a.ex(...V.map(v=>env[v])))<1e-9})}catch(e){return false}};
+const eqok2=(s,a)=>{if(a.rq&&!a.rq.test(String(s).replace(/\s/g,"")))return false;s=String(s).toLowerCase().replace(/\s/g,"").replace(/[×·]/g,"*").replace(/÷/g,"/").replace(/−/g,"-").replace(/,/g,".");const p=s.split("=");if(p.length!=2||!p[0]||!p[1])return false;const V=a.vars.map(v=>v.toLowerCase()),vv=V.join("");const fx=t=>new RegExp("^[0-9.+\\-*/()"+vv+"]+$").test(t)?t.replace(new RegExp("([0-9)])(?=["+vv+"(])","g"),"$1*").replace(new RegExp("(["+vv+"])(?=[0-9"+vv+"(])","g"),"$1*"):null;const L=fx(p[0]),Rr=fx(p[1]);if(L===null||Rr===null)return false;try{const f=n=>{const env={};V.forEach(v=>env[v]=n);return ev(L,env)-ev(Rr,env)};return Math.abs(f(a.root))<1e-9&&Math.abs(f(a.root+1))>1e-9&&Math.abs(f(a.root-1))>1e-9}catch(x){return false}};
+const lsok=(s,a)=>{const ints=a.every(Number.isInteger),n=(String(s).replace(/−/g,"-").match(ints?/-?\d+/g:/-?\d+(?:[.,]\d+)?/g)||[]).map(t=>+t.replace(",","."));return n.length==a.length&&srt(n).every((v,k)=>v===srt(a)[k])};
+const ck=(s,a)=>{if(typeof a=="number")return num(s)===a;if(a.fr!==undefined){const t=String(s).replace(/\s/g,"").replace("−","-").replace(",",".");let v;if(t.includes("/")){const[p,q]=t.split("/");v=+p/+q}else{if(a.need)return false;v=+t}return Math.abs(v-a.fr)<1e-9}if(a.lo!==undefined){const n=num(s);return n>=a.lo&&n<=a.hi}if(a.eq)return eqok2(s,a);if(a.ex)return exok(s,a);if(a.list)return lsok(s,a.list);return false};
+const RE=/[\d(][\d\s,.()+−×÷=≈<>]*[\d)]/g;
+const ni=s=>s.replace(RE,m=>/[=+−×÷≈<>]/.test(m)?`<span class="ni">${m}</span>`:m);
+const nw=q=>q.replace(/\[\[((?:(?!\]\]).)*)\]\](?=\s*(?:<|$))/g,(m,a)=>`<span class="nw">${a}</span>`).replace(/\[\[((?:(?!\]\]).)*)\]\]/g,(m,a)=>`<span class="ni">${a}</span>`);
+const steps=e=>"<ol>"+e.split("~").map(s=>"<li>"+(s.includes("<")?s:ni(s))+"</li>").join("")+"</ol>";
+const fit=r=>r.querySelectorAll(".nw,.fb li,.rv li").forEach(x=>{if(x.querySelector("table,svg,pre"))return;let s=parseFloat(getComputedStyle(x).fontSize);const m=s*.7;while(x.scrollWidth>x.clientWidth+1&&s>m){s-=.5;x.style.fontSize=s+"px"}});
+const pts=x=>x.t=="mf"?2:x.pf?x.a.length:1;
+const ans=x=>x.t=="gx"?fmt(x.a)+" ("+Math.round(x.a*100)+" carreaux coloriés)":x.t=="mf"?x.s.map(k=>x.o[k]).join(" ; ")+" ; "+fmt(x.a[0]):ans0(x);
+const uans=(x,v,r)=>x.t=="gx"?v+" ("+((r&&r.p)||[]).length+" carreaux coloriés)":x.t=="mf"?((r&&r.p)||[]).map(k=>x.o[k]).join(" ; ")+" ; "+v:uans0(x,v);
+const gpts=x=>{const c=[];for(let k=x.r[0];k<=x.r[1];k++){const b=x.fn(k);if(Number.isInteger(b)&&b>=x.r[2]&&b<=x.r[3])c.push([k,b])}return c};
+const lab=k=>"Question "+(k+1)+" sur "+Q.length+(Q[k].pf||Q[k].t=="mf"?" · "+pts(Q[k])+" points":"");
+const sd=a=>typeof a=="number"?fmt(a):a.s;
+const ans0=x=>x.t=="m"?x.o[x.a]:x.t=="ms"?x.a.map(k=>x.o[k]).join(" ; "):x.t=="i"?x.a.map(sd).join(" ; "):x.t=="or"?x.ord.map(k=>x.it[k].l).join(" ; "):x.t=="n"?"par exemple "+sol(x.lo,x.hi,x.p).slice(0,3).map(fmt).join(", "):x.t=="g"?"par exemple "+gpts(x).slice(0,3).map(p=>"("+p[0]+" ; "+p[1]+")").join(", "):"par exemple "+x.ex.map(fmt).join(", ");
+const uans0=(x,v)=>x.t=="m"?x.o[v]:x.t=="ms"?[...v].map(k=>x.o[k]).join(" ; "):v;
+function upd(x){if(x.live){const v=[...document.querySelectorAll("#in input")].map(n=>num(n.value));$("#lv").innerHTML=x.live(v)}}
+const KEY_PROG="sb_progress_"+REVISION_ID;
+function save(){try{localStorage.setItem(KEY_PROG,JSON.stringify({i,R},(k,v)=>v instanceof Set?{$set:[...v]}:v))}catch(e){}}
+function load(){try{const d=JSON.parse(localStorage.getItem(KEY_PROG),(k,v)=>v&&v.$set?new Set(v.$set):v);if(d&&Array.isArray(d.R)&&d.i>=0&&d.i<=Q.length){i=d.i;R=d.R}}catch(e){}}
+function show(){
+ save();
+ if(i>=Q.length)return end();
+ const x=Q[i];sel=-1;P=[];MS=new Set();SQ=[];let h="";
+ if(x.t=="m"||x.t=="ms"||x.t=="mf")h=x.o.map((o,k)=>`<button class="o" data-k="${k}">${String.fromCharCode(65+k)}. ${o}</button>`).join("");
+ else if(x.t=="i"||x.t=="o"){const L=x.f||(x.t=="o"?[1,2,3].map(k=>"Réponse "+k):[""]);h=L.map((p,k)=>`${p?`<div class="lab">${p}</div>`:""}<input id="v${k}" placeholder="Écris ta réponse" autocomplete="off">`).join("")}
+ else if(x.t=="gx")h=`<div id="gxg">${gi(x.ng)}</div><div class="lab" id="cnt">Carreaux coloriés : 0</div><button class="btn g" id="clr">Effacer le coloriage</button><div class="lab">Résultat (écris le nombre décimal) :</div><input id="v0" placeholder="Écris ta réponse" autocomplete="off">`;
+ else if(x.t=="n")h=`<div id="nl">${nlq(x.lo,x.hi)}</div><div class="lab" id="cnt">Points placés : 0/3</div><button class="btn g" id="clr">Effacer les points</button>`;
+ else if(x.t=="g")h=`<div id="gr">${gr(...x.r,[])}</div><div class="lab" id="cnt">Points placés : 0/3</div><button class="btn g" id="clr">Effacer les points</button>`;
+ else if(x.t=="or")h=`<div class="chips">${x.it.map((o,k)=>`<button class="chip" data-k="${k}">${o.l}</button>`).join("")}</div><div class="lab">Ton ordre :</div><div class="seq" id="seq"></div><button class="btn g" id="clr">Effacer</button>`;
+ if(x.t=="mf")h+=`<div class="lab">Résultat :</div><input id="v0" placeholder="Écris ta réponse" autocomplete="off">`;
+ if(x.live)h+=`<div id="lv">${x.live([])}</div>`;
+ app.innerHTML=`<div class="bar"><i style="width:${i/Q.length*100}%"></i></div><p class="lab">${lab(i)}</p><div class="card"><h2>${nw(x.q)}</h2><div id="in">${h}</div><div id="fb"></div>${i>0?'<button class="btn g" id="pv">← Précédent</button>':""}<button class="btn" id="go">Vérifier</button></div>`;
+ document.querySelectorAll(".o").forEach(b=>b.onclick=()=>{if(R[i])return;const k=+b.dataset.k;if(x.t=="ms"||x.t=="mf"){MS.has(k)?MS.delete(k):MS.add(k);b.classList.toggle("s")}else{sel=k;document.querySelectorAll(".o").forEach(c=>c.classList.toggle("s",c==b))}});
+ cur=null;document.querySelectorAll("#in input").forEach(n=>{n.inputMode="none";n.onfocus=()=>cur=n;n.oninput=()=>upd(x);n.onkeydown=e=>e.key=="Enter"&&$("#go").click()});
+ if(x.t=="i"||x.t=="o"||x.t=="gx"||x.t=="mf"){const dcA=x.dc||(x.t=="gx"?x.a%1:(x.a||[]).some(v=>{const n=typeof v=="object"?(v.v!==undefined?v.v:0):v;return typeof n=="number"&&n%1}));const ks=x.kk||[...(x.neg?["−"]:[]),...(dcA?[","]:[]),...(x.sl?["/"]:[])];const kp=document.createElement("div");kp.className="kp";kp.innerHTML=["1","2","3","4","5","6","7","8","9"].concat(ks,["0","⌫"]).map(k=>`<button type="button" class="kb">${k}</button>`).join("");$("#in").appendChild(kp);kp.onmousedown=e=>e.preventDefault();kp.onclick=e=>{const b=e.target.closest(".kb");if(!b||R[i])return;const n=cur||[...document.querySelectorAll("#in input")].find(t=>!t.value)||document.querySelector("#in input");n.value=b.textContent=="⌫"?n.value.slice(0,-1):n.value+b.textContent;n.focus();upd(x)}}
+ if(x.t=="gx"){GS=new Set();const gx=$("#gxg");gx.onclick=e=>{if(R[i])return;const t=e.target.closest("rect[data-i]");if(!t)return;const k=+t.dataset.i;if(GS.has(k)){GS.delete(k);t.setAttribute("fill","transparent")}else{GS.add(k);t.setAttribute("fill","#2f6fed");t.setAttribute("fill-opacity",".6")}$("#cnt").textContent="Carreaux coloriés : "+GS.size};$("#clr").onclick=()=>{if(R[i])return;GS=new Set();gx.querySelectorAll("rect").forEach(t=>t.setAttribute("fill","transparent"));$("#cnt").textContent="Carreaux coloriés : 0"}}
+ if(x.t=="n"){const dr=()=>{$("#nl").innerHTML=nlq(x.lo,x.hi,P);$("#cnt").textContent="Points placés : "+P.length+"/3"};$("#nl").onclick=e=>{if(R[i])return;const s=$("#nl svg"),r=s.getBoundingClientRect(),W=s.viewBox.baseVal.width,n=Math.round(((e.clientX-r.left)*W/r.width-22)/30)+x.lo;if(n<x.lo||n>x.hi)return;const k=P.indexOf(n);if(k>=0)P.splice(k,1);else if(P.length<3)P.push(n);dr()};$("#clr").onclick=()=>{if(!R[i]){P=[];dr()}}}
+ if(x.t=="g"){const[x0,x1,y0,y1]=x.r;const dr=()=>{$("#gr").innerHTML=gr(...x.r,P);$("#cnt").textContent="Points placés : "+P.length+"/3"};$("#gr").onclick=e=>{if(R[i])return;const s=$("#gr svg"),r=s.getBoundingClientRect(),W=s.viewBox.baseVal.width,H=s.viewBox.baseVal.height,k=W/r.width,a=Math.round(((e.clientX-r.left)*k-30)/36)+x0,b=Math.round((H-30-(e.clientY-r.top)*k)/36)+y0;if(a<x0||a>x1||b<y0||b>y1)return;const j=P.findIndex(p=>p[0]==a&&p[1]==b);if(j>=0)P.splice(j,1);else if(P.length<3)P.push([a,b]);dr()};$("#clr").onclick=()=>{if(!R[i]){P=[];dr()}}}
+ if(x.t=="or"){const dr=()=>{$("#seq").innerHTML=SQ.map((k,n)=>`<b>${n+1}.</b> ${x.it[k].l}`).join(" &nbsp;→&nbsp; ");document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("u",SQ.includes(+c.dataset.k)))};document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{if(R[i])return;const k=+c.dataset.k;if(!SQ.includes(k)){SQ.push(k);dr()}});$("#clr").onclick=()=>{if(!R[i]){SQ=[];dr()}}}
+ $("#go").onclick=check;fit(app);
+ if(i>0)$("#pv").onclick=()=>{i--;show();scrollTo(0,0)};
+ if(R[i])done();
+}
+function done(){
+ const x=Q[i],{v,ok,pts:pt}=R[i];let ex=x.e;
+ if(x.t=="i"||x.t=="o"||x.t=="gx"||x.t=="mf"){const ins=[...document.querySelectorAll("#in input")],vs=String(v).split(" ; ");ins.forEach((n,k)=>{n.value=vs[k];n.disabled=true});const kp=$(".kp");if(kp)kp.style.display="none";upd(x);if(x.t=="gx"){document.querySelectorAll("#gxg rect").forEach(t=>{const on=R[i].p.includes(+t.dataset.i);t.setAttribute("fill",on?"#2f6fed":"transparent");if(on)t.setAttribute("fill-opacity",".6")});$("#clr").style.display="none"}}
+ else if(x.t=="n"){$("#nl").innerHTML=nlq(x.lo,x.hi,R[i].p,R[i].p.map(x.p));$("#clr").style.display="none"}
+ else if(x.t=="g"){$("#gr").innerHTML=gr(...x.r,R[i].p,R[i].p.map(p=>Math.abs(x.fn(p[0])-p[1])<1e-9));$("#clr").style.display="none";ex+="~Points corrects et droite :"+gr(...x.r,gpts(x),null,x.fn)}
+ else if(x.t=="or"){SQ=R[i].p;$("#seq").innerHTML=SQ.map((k,n)=>`<b>${n+1}.</b> ${x.it[k].l}`).join(" &nbsp;→&nbsp; ");document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("u",SQ.includes(+c.dataset.k)));$("#clr").style.display="none"}
+ else document.querySelectorAll(".o").forEach(b=>{const k=+b.dataset.k,good=x.t=="ms"?x.a.includes(k):k==x.a,chosen=x.t=="ms"?v.has(k):k==v;b.classList.remove("s");if(good)b.classList.add("ok");else if(chosen)b.classList.add("ko")});
+ if(x.t=="mf")document.querySelectorAll(".o").forEach(b=>{const k=+b.dataset.k;b.classList.remove("s");if(x.s.includes(k))b.classList.add("ok");else if(R[i].p.includes(k))b.classList.add("ko")});
+ $("#fb").innerHTML=`<div class="fb ${ok?"g":"r"}"><b>${ok?"✅ Bonne réponse !":(x.pf||x.t=="mf")&&pt>0?"⚠️ Réponse partielle : "+pt+" point sur "+pts(x):"❌ Réponse incorrecte"}</b>${ok?"":"<br>Bonne réponse : <b>"+ans(x)+"</b>"}<br>Explication :${steps(ex)}</div>`;
+ $("#go").textContent=i==Q.length-1?"Voir ma note →":"Suivant →";fit($("#fb"));
+}
+function check(){
+ if(R[i]){i++;return show()}
+ const x=Q[i];let v,ok,p,pt;
+ if(x.t=="i"){const vs=[...document.querySelectorAll("#in input")].map(n=>n.value.trim());if(vs.some(s=>!s))return;v=vs.join(" ; ");if(x.set){const a=srt(vs.map(num)),b=srt(x.a);ok=a.every((t,k)=>t===b[k]);pt=ok?1:0}else{const fk=vs.map((s,k)=>ck(s,x.a[k]));ok=fk.every(Boolean);pt=x.pf?fk.filter(Boolean).length:ok?1:0}}
+ else if(x.t=="gx"){const s=$("#in input").value.trim();if(!s)return;p=[...GS];v=s;ok=num(s)===x.a&&p.length===Math.round(x.a*100);pt=ok?1:0}
+ else if(x.t=="o"){const vs=[...document.querySelectorAll("#in input")].map(n=>n.value.trim());if(vs.some(s=>!s))return;v=vs.join(" ; ");const a=vs.map(num);ok=a.every(isFinite)&&new Set(a).size==3&&a.every(x.p);pt=ok?1:0}
+ else if(x.t=="n"){if(P.length<3)return;p=P.slice();v=p.join(" ; ");ok=p.every(x.p);pt=ok?1:0}
+ else if(x.t=="g"){if(P.length<3)return;p=P.slice();v=p.map(a=>"("+a[0]+" ; "+a[1]+")").join(" ; ");ok=p.every(a=>Math.abs(x.fn(a[0])-a[1])<1e-9);pt=ok?1:0}
+ else if(x.t=="or"){if(SQ.length<x.it.length)return;p=SQ.slice();v=p.map(k=>x.it[k].l).join(" ; ");ok=p.every((k,n)=>k==x.ord[n]);pt=ok?1:0}
+ else if(x.t=="mf"){const s=$("#in input").value.trim();if(!MS.size||!s)return;const so=x.s.length==MS.size&&x.s.every(k=>MS.has(k)),no=ck(s,x.a[0]);v=s;p=[...MS];ok=so&&no;pt=(so?1:0)+(no?1:0)}
+ else if(x.t=="ms"){if(!MS.size)return;v=new Set(MS);ok=v.size==x.a.length&&x.a.every(k=>v.has(k));pt=ok?1:0}
+ else{if(sel<0)return;v=sel;ok=sel==x.a;pt=ok?1:0}
+ R[i]={v,ok,p,pts:pt};save();done();
+}
+function end(){
+ const n=R.reduce((s,r)=>s+r.pts,0),tot=Q.reduce((s,x)=>s+pts(x),0),p=n/tot;
+ const msg=p>=.9?"Excellent travail ! 🌟":p>=.7?"Très bien, continue ! 👏":p>=.5?"Pas mal, revois les explications. 💪":"Courage ! Recommence après avoir lu les corrections. 📘";
+ app.innerHTML=`<div class="card"><h1 style="text-align:center">Résultat</h1><p class="big">${n} / ${tot}</p><p style="text-align:center">${R.filter(r=>r.ok).length} questions justes sur ${Q.length}<br>${msg}</p><div style="text-align:center"><button class="btn" id="r1">🔄 Recommencer</button><button class="btn g" id="r2">👁 Afficher les réponses</button></div></div><div id="rv"></div>`;
+ $("#r1").onclick=()=>{i=0;R=[];show();scrollTo(0,0)};
+ $("#r2").onclick=()=>{rev();$("#rv").scrollIntoView()};
+}
+function rev(){
+ $("#rv").innerHTML=`<div class="card"><h2>Révision corrigée</h2>`+Q.map((x,k)=>{const r=R[k];return `<div class="rv"><small>${lab(k)}</small><br><b>${nw(x.q)}</b><br>${r.ok?"✅":"❌"} Ta réponse : ${uans(x,r.v,r)}<br>✔ Réponse : <b>${ans(x)}</b>${steps(x.e)}</div>`}).join("")+`</div>`;fit($("#rv"));
+}
+initStudentBox();
+load();
+show();
+</script></body></html>
